@@ -11,6 +11,9 @@
 npm-debug.log
 yarn-error.log
 
+# Environment files (if you store API keys or secrets)
+src/environments/environment*.ts
+
 # IDEs and editors
 .idea/
 .project

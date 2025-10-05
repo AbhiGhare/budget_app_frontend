@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": "5352",
+      "username": "admin",
+      "password": "1234"
+    },
+    {
+      "id": "5353",
+      "username": "test",
+      "password": "12345"
+    }
+  ],
+  "salary": [
+    {
+      "id": "b594",
+      "month": "2025-10",
+      "amount": 15000,
+      "daily": 12000,
+      "secret": 3000,
+      "userId": "5353"
+    },
+    {
+      "id": "4a76",
+      "month": "2025-10",
+      "amount": 20000,
+      "daily": 15000,
+      "secret": 5000,
+      "userId": "5352"
+    }
+  ],
+  "expenses": []
+}
